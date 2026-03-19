@@ -1,0 +1,9 @@
+EventID: 4625 | Failed Logon | User: admin | Source IP: 192.168.1.10
+EventID: 4625 | Failed Logon | User: admin | Source IP: 192.168.1.10
+EventID: 4625 | Failed Logon | User: admin | Source IP: 192.168.1.10
+EventID: 4625 | Failed Logon | User: admin | Source IP: 192.168.1.10
+EventID: 4625 | Failed Logon | User: admin | Source IP: 192.168.1.10
+EventID: 4624 | Successful Logon | User: admin | Source IP: 192.168.1.10
+EventID: 4672 | Special Privileges Assigned | User: admin
+EventID: 4625 | Failed Logon | User: guest | Source IP: 10.0.0.5
+EventID: 4625 | Failed Logon | User: guest | Source IP: 10.0.0.5

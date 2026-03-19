@@ -1,0 +1,14 @@
+title: Brute Force Detection
+id: 12345
+status: experimental
+description: Detect multiple failed login attempts followed by success
+logsource:
+  product: windows
+  service: security
+detection:
+  selection_failed:
+    EventID: 4625
+  selection_success:
+    EventID: 4624
+  condition: selection_failed > 5 followed_by selection_success
+level: high
