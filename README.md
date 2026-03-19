@@ -1,3 +1,10 @@
+## 🔍 SOC Investigation Scenario
+
+This project simulates a real-world brute force attack on a Windows system.
+
+As a SOC analyst, I analyzed authentication logs, identified suspicious patterns, correlated events, and performed incident response actions.
+
+
 # SOC Investigation Lab – Brute Force Detection
 
 ## Overview
